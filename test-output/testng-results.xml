@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-05-29T13:38:01 IST" name="CrossBrowserSuite" finished-at="2025-05-29T13:38:19 IST" duration-ms="18443">
+    <groups>
+    </groups>
+    <test started-at="2025-05-29T13:38:01 IST" name="ChromeTests" finished-at="2025-05-29T13:38:19 IST" duration-ms="17738">
+      <class name="Crossbrowser.Login">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:Crossbrowser.Login@34a3d150]" started-at="2025-05-29T13:38:01 IST" name="setup" finished-at="2025-05-29T13:38:09 IST" duration-ms="8329" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginWithInvalidCredentials()[pri:0, instance:Crossbrowser.Login@34a3d150]" started-at="2025-05-29T13:38:09 IST" name="loginWithInvalidCredentials" finished-at="2025-05-29T13:38:11 IST" duration-ms="1411" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Crossbrowser.Login@34a3d150]" started-at="2025-05-29T13:38:11 IST" name="tearDown" finished-at="2025-05-29T13:38:11 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Crossbrowser.Login -->
+      <class name="Crossbrowser.Titletest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:Crossbrowser.Titletest@51399530]" started-at="2025-05-29T13:38:11 IST" name="setup" finished-at="2025-05-29T13:38:18 IST" duration-ms="7411" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLoginPageTitle()[pri:0, instance:Crossbrowser.Titletest@51399530]" started-at="2025-05-29T13:38:18 IST" name="testLoginPageTitle" finished-at="2025-05-29T13:38:18 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginPageTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Crossbrowser.Titletest@51399530]" started-at="2025-05-29T13:38:18 IST" name="tearDown" finished-at="2025-05-29T13:38:19 IST" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Crossbrowser.Titletest -->
+    </test> <!-- ChromeTests -->
+    <test started-at="2025-05-29T13:38:01 IST" name="EdgeTests" finished-at="2025-05-29T13:38:19 IST" duration-ms="18442">
+      <class name="Crossbrowser.Login">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:Crossbrowser.Login@662ac478]" started-at="2025-05-29T13:38:01 IST" name="setup" finished-at="2025-05-29T13:38:08 IST" duration-ms="7455" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginWithInvalidCredentials()[pri:0, instance:Crossbrowser.Login@662ac478]" started-at="2025-05-29T13:38:08 IST" name="loginWithInvalidCredentials" finished-at="2025-05-29T13:38:11 IST" duration-ms="2425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Crossbrowser.Login@662ac478]" started-at="2025-05-29T13:38:11 IST" name="tearDown" finished-at="2025-05-29T13:38:12 IST" duration-ms="1391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Crossbrowser.Login -->
+      <class name="Crossbrowser.Titletest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:Crossbrowser.Titletest@6743e411]" started-at="2025-05-29T13:38:12 IST" name="setup" finished-at="2025-05-29T13:38:18 IST" duration-ms="5755" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLoginPageTitle()[pri:0, instance:Crossbrowser.Titletest@6743e411]" started-at="2025-05-29T13:38:18 IST" name="testLoginPageTitle" finished-at="2025-05-29T13:38:18 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginPageTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Crossbrowser.Titletest@6743e411]" started-at="2025-05-29T13:38:18 IST" name="tearDown" finished-at="2025-05-29T13:38:19 IST" duration-ms="1340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Crossbrowser.Titletest -->
+    </test> <!-- EdgeTests -->
+  </suite> <!-- CrossBrowserSuite -->
+</testng-results>

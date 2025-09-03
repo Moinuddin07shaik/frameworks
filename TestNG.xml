@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Learing TestNG ">
+
+<parameter name="un" value="moinuddinshaik7089@gmail.com"></parameter>
+<parameter name="pwd" value="Moin@7089"></parameter>
+
+  <test name="TestNG test">
+ 
+    <classes>
+ <!--    <class name="TestNg.Firstscript"></class> 
+      <class name="TestNg.Secondscript"></class> -->
+      <class name="TestNg.parameterization"></class>
+
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
